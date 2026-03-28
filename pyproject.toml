@@ -18,9 +18,9 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/your-username/plonq"
-Repository = "https://github.com/your-username/plonq"
-Issues = "https://github.com/your-username/plonq/issues"
+Homepage = "https://github.com/StuehlerM/plonq"
+Repository = "https://github.com/StuehlerM/plonq"
+Issues = "https://github.com/StuehlerM/plonq/issues"
 
 [project.optional-dependencies]
 dev = ["pytest>=8", "mypy>=1.9"]
